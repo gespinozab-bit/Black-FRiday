@@ -1,0 +1,9 @@
+# Configuracion base de Prometheus para el proyecto academico Operación Black Friday.
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  - job_name: "black-friday-api"
+    metrics_path: "/metrics"
+    static_configs:
+      - targets: ["api:3000"]

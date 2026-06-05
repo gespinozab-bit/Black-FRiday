@@ -1,0 +1,14 @@
+{
+  "name": "black-friday-observabilidad-api",
+  "version": "1.0.0",
+  "description": "API base para el proyecto academico Operación Black Friday.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.3",
+    "prom-client": "^15.1.3"
+  }
+}

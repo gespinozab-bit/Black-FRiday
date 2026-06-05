@@ -1,0 +1,12 @@
+# Provisioning base de dashboards para el proyecto academico.
+apiVersion: 1
+
+providers:
+  - name: "Operación Black Friday"
+    orgId: 1
+    folder: "Operación Black Friday"
+    type: file
+    disableDeletion: false
+    editable: true
+    options:
+      path: /var/lib/grafana/dashboards
